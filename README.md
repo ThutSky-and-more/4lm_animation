@@ -22,7 +22,7 @@ Quellen:
 
 Die genauen Quellen, Feed-Versionen, Zeiträume und Zahlen stehen in [`dist/assets/timetable.meta.json`](dist/assets/timetable.meta.json). Die Karte zeigt Soll-Fahrten; keine Echtzeitdaten und keine GPS-Ortung. Die Positionen und Linien werden zwischen aufeinanderfolgenden Halten **linear interpoliert** und können daher von Strassen und Gleisen abweichen. Die regionalen Quellen enthalten auch Grenzverbindungen, sind aber keine Garantie für jede Linie aller vier Länder. Nicht gelieferte Fahrten werden nicht erfunden. Frequenzbasierte Verkehre ohne individuelle Abfahrtszeiten sind ausgeschlossen. Kalenderausnahmen und Zeiten nach Mitternacht werden beim Import berücksichtigt.
 
-Die JSON-Datei ist zusätzlich gzip-komprimiert. Moderne Browser laden die kleine komprimierte Fassung über `DecompressionStream`; die unkomprimierte Datei dient als Fallback.
+Wiederkehrende Halte- und Zeitmuster werden verlustfrei geteilt. Die JSON-Datei ist zusätzlich gzip-komprimiert (rund 1,8 MB im mitgelieferten Stand). Moderne Browser laden die kleine komprimierte Fassung über `DecompressionStream`; die unkomprimierte Datei dient als Fallback.
 
 ## Ansehen und bearbeiten
 

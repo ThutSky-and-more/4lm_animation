@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "bounds": [
+    8.3,
+    46.94,
+    10.42,
+    48.18
+  ],
+  "timezone": "Europe/Zurich",
+  "positionMethod": "linear_between_scheduled_stops",
+  "sources": [
+    {
+      "name": "Swiss-geOps",
+      "file": "swiss-geops.zip",
+      "trips": 70077,
+      "feedInfo": [
+        {
+          "feed_publisher_name": "SBB",
+          "feed_publisher_url": "http://www.sbb.ch",
+          "feed_lang": "de",
+          "feed_start_date": "20251214",
+          "feed_end_date": "20261212",
+          "feed_version": "Fahrplan 2026"
+        }
+      ],
+      "url": "https://gtfs.geops.de/dl/gtfs_complete.zip",
+      "termsUrl": "https://opentransportdata.swiss/de/terms-of-use/",
+      "retrievedDate": "2026-12-08"
+    },
+    {
+      "name": "NVBW-Freiburg",
+      "file": "freiburg.zip",
+      "trips": 9712,
+      "feedInfo": [
+        {
+          "feed_publisher_name": "NVBW",
+          "feed_publisher_url": "http://www.nvbw.de",
+          "feed_lang": "DE",
+          "feed_start_date": "20260913",
+          "feed_end_date": "20270227",
+          "feed_version": "20261128"
+        }
+      ],
+      "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_ohne_liniennetz/rbfreiburg.zip",
+      "termsUrl": "https://www.nvbw.de/open-data/fahrplandaten",
+      "retrievedDate": "2026-12-08"
+    },
+    {
+      "name": "NVBW-Tuebingen",
+      "file": "tuebingen.zip",
+      "trips": 8366,
+      "feedInfo": [
+        {
+          "feed_publisher_name": "NVBW",
+          "feed_publisher_url": "http://www.nvbw.de",
+          "feed_lang": "DE",
+          "feed_start_date": "20260913",
+          "feed_end_date": "20270227",
+          "feed_version": "20261128"
+        }
+      ],
+      "url": "https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_ohne_liniennetz/rbtuebingen.zip",
+      "termsUrl": "https://www.nvbw.de/open-data/fahrplandaten",
+      "retrievedDate": "2026-12-08"
+    }
+  ],
+  "excludedFrequencyTemplates": 1909,
+  "journeySections": 88155,
+  "stops": 20804,
+  "routes": 1593,
+  "modeCounts": {
+    "0": 14202,
+    "1": 73490,
+    "2": 463
+  }
+}

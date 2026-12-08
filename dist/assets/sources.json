@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "file": "assets/logo.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/20251129_4LM_Logo_final_CMYK_345mm_Frutiger_V3a.png",
+      "bytes": 8314
+    },
+    {
+      "file": "assets/lindau.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/4-Laender-Mobil-GmbH-Fotomontage-Zuege-in-Lindau-Bild-Achim-Mende-scaled.jpg",
+      "bytes": 445272
+    },
+    {
+      "file": "assets/faehre.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/20230921_Sonnenaufgaben_FaehreKN-Mbg_JCThieke_1-1024x768.jpg",
+      "bytes": 59702
+    },
+    {
+      "file": "assets/geschaeftsstelle.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/IMG_E6451-edited-1024x768.jpg",
+      "bytes": 52034
+    },
+    {
+      "file": "assets/streckennetz.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/20260614_Screenshot_S-BahnBodensee_1384x1002-1024x741.png",
+      "bytes": 38586
+    },
+    {
+      "file": "assets/bodensee-ticket.webp",
+      "source": "https://4laendermobil.com/wp-content/uploads/2026/06/1032x774_BoTic_Pavillon_2026_Web-1024x768.png",
+      "bytes": 82824
+    }
+  ],
+  "geography": [
+    "https://www.naturalearthdata.com/",
+    "https://github.com/datasets/geo-countries",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_lakes.geojson"
+  ]
+}
