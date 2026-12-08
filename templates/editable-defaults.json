@@ -31,7 +31,7 @@
       "tag": "p"
     },
     "home_006": {
-      "html": "<a data-id=\"https://www.bodensee-ticket.com\" data-type=\"link\" href=\"https://www.bodensee-ticket.com\" rel=\"noreferrer noopener\" target=\"_blank\">S-Bahn Bodensee</a>",
+      "html": "<a data-id=\"https://www.s-bahn-bodensee.com\" data-type=\"link\" href=\"https://www.s-bahn-bodensee.com\" rel=\"noreferrer noopener\" target=\"_blank\">S-Bahn Bodensee</a>",
       "text": "S-Bahn Bodensee",
       "tag": "h3"
     },
@@ -41,7 +41,7 @@
       "tag": "p"
     },
     "home_008": {
-      "html": "<a data-id=\"https://www.bodensee-ticket.com\" data-type=\"link\" href=\"https://www.bodensee-ticket.com\" rel=\"noreferrer noopener\" target=\"_blank\">Aktuelles / Presse</a>",
+      "html": "<a data-id=\"news.html\" data-type=\"link\" href=\"news.html\" rel=\"noreferrer noopener\" target=\"_blank\">Aktuelles / Presse</a>",
       "text": "Aktuelles / Presse",
       "tag": "h3"
     },

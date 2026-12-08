@@ -1,0 +1,49 @@
+/* Finishing details shared by the original layout and the editorial pages. */
+:root{--4lm-accent:#d95f17;--4lm-ink:#252334;--4lm-line:#e6e4e9}
+::selection{background:#f9d7bd;color:var(--4lm-ink)}
+a,button,input,select,textarea{-webkit-tap-highlight-color:#ee701533}
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid var(--4lm-accent);outline-offset:5px;border-radius:3px}
+.site-header{transition:box-shadow .2s ease;background:#fff}
+.site-header.is-scrolled{box-shadow:0 4px 22px #25233412}
+.site-header nav .wp-block-navigation-item__content{position:relative;text-decoration:none}
+.site-header nav .wp-block-navigation-item__content::after{content:"";position:absolute;left:0;right:.2em;bottom:-8px;height:2px;background:var(--4lm-accent);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+.site-header nav .wp-block-navigation-item__content:hover::after,.site-header nav a[aria-current=page]::after{transform:scaleX(1)}
+.wp-block-button__link{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.wp-block-button__link:hover{transform:translateY(-2px);box-shadow:0 8px 20px #25233420}
+main [class*="item-card-1--align-center"]{transition:transform .2s ease,box-shadow .2s ease}
+main [class*="item-card-1--align-center"]:hover{transform:translateY(-4px);box-shadow:0 14px 35px #25233414}
+main .wp-block-cover .wp-block-image{transition:transform .25s ease}
+main .wp-block-cover .wp-block-image:hover{transform:translateY(-3px)}
+.wp-block-accordion-heading__toggle{transition:background-color .18s ease}
+.wp-block-accordion-heading__toggle:hover{background:#ee70150a}
+.cms-editorial{padding-top:72px}
+.cms-editorial h1{letter-spacing:-.035em;text-wrap:balance;margin-bottom:30px;color:var(--4lm-ink)}
+.cms-editorial h2,.cms-job-card h2{letter-spacing:-.025em;line-height:1.25}
+.cms-news-grid{gap:28px}
+.cms-news-card{border:1px solid var(--4lm-line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 5px 24px #25233408;transition:transform .2s ease,box-shadow .2s ease}
+.cms-news-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #25233414}
+.cms-news-card>a{display:block;height:100%}
+.cms-news-card img{display:block;object-fit:contain;background:#f5f4f6}
+.cms-news-card :is(h2,p){margin-inline:24px}
+.cms-news-card h2{margin-block:14px}
+.cms-news-card p:last-child{margin-bottom:28px;line-height:1.6;color:#5c5965}
+.cms-date{letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.cms-article-image{border-radius:16px;background:#f7f6f8}
+.cms-job-card{border:1px solid var(--4lm-line);border-radius:16px;padding:28px 32px;margin-bottom:24px;background:#fff;box-shadow:0 5px 24px #25233406}
+.cms-job-card h2{margin-top:0}
+.cms-job-card h2 a{text-decoration:none}
+.cms-job-card h2 a:hover{color:var(--4lm-accent)}
+.cms-job-card p{color:#65616b}
+@media(max-width:781px){
+ .site-header nav .wp-block-navigation-item__content::after{bottom:0}
+ .wp-block-navigation__responsive-container.is-menu-open{padding:30px 26px!important;background:#fff!important}
+ .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item{padding-block:6px}
+ .wp-block-navigation__responsive-container-close{padding:12px!important}
+ .cms-editorial{padding:44px 24px 65px}
+ .cms-editorial h1{margin-bottom:24px}
+ .cms-job-card{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){
+ .site-header,.site-header nav a::after,.wp-block-button__link,main [class*="item-card-1--align-center"],main .wp-block-cover .wp-block-image,.cms-news-card{transition:none}
+ .wp-block-button__link:hover,main [class*="item-card-1--align-center"]:hover,main .wp-block-cover .wp-block-image:hover,.cms-news-card:hover{transform:none}
+}

@@ -44,6 +44,10 @@ if(header){new ResizeObserver(entries=>{
   document.documentElement.style.setProperty('--ext-header-height',height+'px');
   document.body.style.setProperty('--header',height+'px');
 }).observe(header);}
+if(header){
+  const updateHeader=()=>header.classList.toggle('is-scrolled',window.scrollY>12);
+  window.addEventListener('scroll',updateHeader,{passive:true});updateHeader();
+}
 for (const button of document.querySelectorAll('.wp-block-accordion-heading__toggle')) {
   const panel=document.getElementById(button.getAttribute('aria-controls'));
   if(!panel)continue;

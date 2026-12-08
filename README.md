@@ -40,7 +40,7 @@ Danach `http://localhost:8080` öffnen. Nicht direkt als `file://` öffnen, weil
 
 - Redaktionsinhalte: `content/`.
 - Seitenstruktur: `templates/`, Erzeugung: `scripts/build.py`.
-- Gestaltung: lokale Original-Styles in den Templates und `dist/assets/original-layout.css`; Karte: `dist/assets/animation.css`.
+- Gestaltung: lokale Original-Styles in den Templates, `dist/assets/original-layout.css` und `dist/assets/enhancements.css`; Karte: `dist/assets/animation.css`.
 - Scrollsteuerung und Kartendarstellung: `dist/assets/map.js`.
 - Gemeinsame Navigation: `dist/assets/ui.js`.
 - Region und Datenauswahl: `scripts/import_gtfs.py`.
