@@ -1,0 +1,55 @@
+{
+  "title": "Kontakt",
+  "blocks": [
+    {
+      "id": "contact_000",
+      "label": "Überschrift: Kontakt",
+      "text": "Kontakt"
+    },
+    {
+      "id": "contact_001",
+      "label": "Foto: Jean-Christophe Thieke (2023)",
+      "text": "Foto: Jean-Christophe Thieke (2023)"
+    },
+    {
+      "id": "contact_002",
+      "label": "Fragen zu einer konkreten Reise, zu Fahrkarten oder zu einer Fahrt richten Sie b",
+      "text": "Fragen zu einer konkreten Reise, zu Fahrkarten oder zu einer Fahrt richten Sie bitte an das zuständige Verkehrsunternehmen oder den jeweiligen Tarifverbund. Dort erhalten Sie die passenden Auskünfte für Ihr Anliegen."
+    },
+    {
+      "id": "contact_003",
+      "label": "Die Geschäftsstelle der 4 Länder Mobil GmbH erreichen Sie über die folgenden Kon",
+      "text": "Die Geschäftsstelle der 4 Länder Mobil GmbH erreichen Sie über die folgenden Kontaktangaben in Kreuzlingen."
+    },
+    {
+      "id": "contact_004",
+      "label": "Bahnhofstrasse 31, Postfach",
+      "text": "Bahnhofstrasse 31, Postfach"
+    },
+    {
+      "id": "contact_005",
+      "label": "8280 Kreuzlingen (Schweiz)",
+      "text": "8280 Kreuzlingen (Schweiz)"
+    },
+    {
+      "id": "contact_006",
+      "label": "+41 71 554 00 35",
+      "text": "+41 71 554 00 35"
+    },
+    {
+      "id": "contact_007",
+      "label": "info @ 4laendermobil.com",
+      "text": "info @ 4laendermobil.com"
+    },
+    {
+      "id": "contact_008",
+      "label": "Informationen zum Bodensee Ticket erhalten Sie auf der zugehörigen Website. Für ",
+      "text": "Informationen zum Bodensee Ticket erhalten Sie auf der zugehörigen Website. Für Fragen zum Angebot steht Ihnen die folgende Kontaktadresse zur Verfügung:"
+    },
+    {
+      "id": "contact_009",
+      "label": "info @ bodensee-ticket.com",
+      "text": "info @ bodensee-ticket.com"
+    }
+  ]
+}

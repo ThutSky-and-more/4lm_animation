@@ -1,0 +1,137 @@
+{
+  "title": "Bilder und Logo",
+  "images": [
+    {
+      "id": "1663a4681307",
+      "label": "Logo der Website",
+      "image": "assets/original/fba569211e-20251129_4LM_Logo_final_CMYK_345mm_Frutiger_V3a.png",
+      "alt": "4 Länder Mobil GmbH"
+    },
+    {
+      "id": "20c3c6548e38",
+      "label": "Titelbild der Startseite",
+      "image": "assets/original/b236d09e7c-4-Laender-Mobil-GmbH-Fotomontage-Zuege-in-Lindau-Bild-Achim-Mende-scaled.jpg",
+      "alt": "Copyright 4 Länder Mobil Gmbh / A. Mende"
+    },
+    {
+      "id": "7ea159afb16e",
+      "label": "Meldungskachel auf der Startseite",
+      "image": "assets/original/ea906c88b1-20260810_Rekordzahlen_BoTic.png",
+      "alt": ""
+    },
+    {
+      "id": "872c82fbde69",
+      "label": "Bodensee Ticket – Bild der Angebotskarte",
+      "image": "assets/original/e42a9235f0-1032x774_BoTic_Pavillon_2026_Web-1024x768.png",
+      "alt": ""
+    },
+    {
+      "id": "de23da6d0e88",
+      "label": "S-Bahn Bodensee – Bild der Angebotskarte",
+      "image": "assets/original/b917267f19-20260614_Screenshot_S-BahnBodensee_1384x1002-1024x741.png",
+      "alt": ""
+    },
+    {
+      "id": "6d2e4696320b",
+      "label": "Aktuelles und Presse – Bild der Angebotskarte",
+      "image": "assets/original/f2fbbdf8fd-PR2_Screenshot-2026-06-16-173540-edited.png",
+      "alt": ""
+    },
+    {
+      "id": "ec0a2a7d1572",
+      "label": "Geschäftsstelle – Bild der Angebotskarte",
+      "image": "assets/original/47769be877-IMG_E6451-edited-scaled.jpg",
+      "alt": ""
+    },
+    {
+      "id": "fa237e73ecf0",
+      "label": "Mission – Übersicht der Vierländerregion",
+      "image": "assets/original/a60f8e7709-20211214_Zielbild_Bodensee_gross-1024x724.jpg",
+      "alt": "Die IBK-Regierungschefkonferenz hat am 10. Dezember 2021 das «Zielbild Raum und Verkehr für die internationale Bodenseeregion» beschlossen. Mit diesem Zielbild verfügen die Regionen rund um den Bodensee über einen Orientierungsrahmen für ein grenzüberschreitend abgestimmtes Raumverständnis."
+    },
+    {
+      "id": "464f8decf7a9",
+      "label": "Gemeinsame Ziele und vernetzte Mobilität in der Vierländerregion Abgestimmte Fahrpläne und Infrastruktur verbinden Städt",
+      "image": "assets/original/c603a77cc5-20240924_LS_Verbunds-Zonen-Uebersicht_24_V2_2-1024x685.png",
+      "alt": ""
+    },
+    {
+      "id": "ede5b5cbb9dd",
+      "label": "Thurbo auf Rheinbrücke bei Schaffhausen © Foto: Christof Sonderegger",
+      "image": "assets/original/11ec25de3c-CD428-450751-683x1024.jpg",
+      "alt": ""
+    },
+    {
+      "id": "c500bb5404dc",
+      "label": "Stefan Thalmann (Präsident)\nKanton Thurgau, Abteilungsleiter Öffentlicher Verkehr / IBK-Kommission Verkehr",
+      "image": "assets/original/03a5de3851-20260617_rsf_kttg_dep-div_stefan-thalmann-edited-1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "7bc93f729753",
+      "label": "Christian Hillbrand (Vize-Präsident)\nVerkehrsverbund Vorarlberg (VVV),\nGeschäftsführer",
+      "image": "assets/original/89aa584e98-CH_small-edited.jpg",
+      "alt": ""
+    },
+    {
+      "id": "ef2142830bab",
+      "label": "Ralf Bendl\nVHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH, Geschäftsführer",
+      "image": "assets/original/202e3462f9-Pressebild-Ralf-Bendl-2013_828x926-edited-1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "f9fdbf8fa482",
+      "label": "Claudia Bossert\nThurbo AG, Unternehmensleiterin",
+      "image": "assets/original/537e26c1e0-20240916-Shooting-GL-und-Verwaltung-edited-1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "3f14e6d34038",
+      "label": "Peter Dittus\nVerkehrsministerium Baden-Württemberg, Referat 35 (Tarife, Verkehrsverbünde, Digitalisierung)",
+      "image": "assets/original/d10d90f523-Dittus1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "9908635d2534",
+      "label": "Bernd Hasenfratz\nBodensee-Oberschwaben Verkehrsverbund GmbH (bodo), Geschäftsführer",
+      "image": "assets/original/5f22e0318a-lenakessler_pressbebilder_bernd_BHFRV-5345-edited-1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "cc227d43f723",
+      "label": "Michel Pfirter\nTarifverbund Ostwind (OTV), Geschäftsführer",
+      "image": "assets/original/3e95dec39c-113-ostwind-businessportraits-michel-edited.jpg",
+      "alt": ""
+    },
+    {
+      "id": "587dad5c54d1",
+      "label": "Frank Weber\nBodensee Schiffsbetriebe GmbH (BSB),\nGeschäftsführer / Stadtwerke Konstanz,\nBetriebsleiter Fährbetrieb",
+      "image": "assets/original/29d9d79cd0-FrankWeber_E8A8148-edited.jpg",
+      "alt": ""
+    },
+    {
+      "id": "dddfaabfef52",
+      "label": "Jean-Christophe Thieke\nGeschäftsleiter der 4 Länder Mobil GmbH",
+      "image": "assets/original/d98ac2c7db-20220906_JCT_CHM4021-edited-scaled.jpg",
+      "alt": ""
+    },
+    {
+      "id": "16c56b0dd0aa",
+      "label": "Sonja Stumme\nMarktmanagement und Marketing 4 Länder Mobil GmbH",
+      "image": "assets/original/4ebde7df18-20240705_SonjaStumme_Welcome_1200x627-edited-1.jpg",
+      "alt": ""
+    },
+    {
+      "id": "db22b5e7dd5c",
+      "label": "Stefan Huwiler\nBuchhaltung/Finanzen/Personal (Thurbo AG, im Auftrag der 4 Länder Mobil GmbH)",
+      "image": "assets/original/a21c117fe2-CD556-02341-edited.jpg",
+      "alt": ""
+    },
+    {
+      "id": "6dda25afbfdb",
+      "label": "Foto: Jean-Christophe Thieke (2023)",
+      "image": "assets/original/5586494f68-20230921_Sonnenaufgaben_FaehreKN-Mbg_JCThieke_1-1024x768.jpg",
+      "alt": "Foto: Jean-Christophe Thieke (2023)"
+    }
+  ]
+}

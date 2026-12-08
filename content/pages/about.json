@@ -1,0 +1,95 @@
+{
+  "title": "Über uns",
+  "blocks": [
+    {
+      "id": "about_000",
+      "label": "Überschrift: Über uns.",
+      "text": "Über uns."
+    },
+    {
+      "id": "about_001",
+      "label": "Wer steckt hinter der 4 Länder Mobil GmbH?",
+      "text": "Wer steckt hinter der 4 Länder Mobil GmbH?"
+    },
+    {
+      "id": "about_003",
+      "label": "Bundesland Baden-Württemberg (25 %) Freistaat Bayern (15 %) Kanton Appenzell Aus",
+      "text": "Bundesland Baden-Württemberg (25 %)\nFreistaat Bayern (15 %)\nKanton Appenzell Ausserrhoden (5 %)\nKanton Appenzell Innerrhoden (5 %)\nKanton Schaffhausen (10 %)\nKanton St.Gallen (10 %)\nKanton Thurgau (10 %)\nVerkehrsverbund Vorarlberg GmbH – für das Land Vorarlberg (10 %)\nFürstentum Liechtenstein (10 %)"
+    },
+    {
+      "id": "about_005",
+      "label": "Aus Deutschland: Landkreis Konstanz Bodensee-Oberschwaben Verkehrsverbund GmbH (",
+      "text": "Aus Deutschland:\nLandkreis Konstanz\nBodensee-Oberschwaben Verkehrsverbund GmbH (bodo),\nauch stellvertretend für die Landkreise Bodenseekreis, Lindau und Ravensburg\nVHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH\nDB Regio AG, Regio Baden-Württemberg\nSBB Deutschland GmbH\nBodensee-Oberschwaben-Bahn GmbH & Co. KG\nArverio Bayern GmbH\nBodensee Schiffsbetriebe GmbH (BSB)\nStadtwerke Konstanz GmbH\nAus Österreich:\nVL Bodenseeschifffahrt GmbH & Co. KG\nAus der Schweiz:\nTarifverbund OSTWIND (OTV)\nAppenzeller Bahnen AG (AB)\nBUS Ostschweiz AG\nPostauto AG\nSchweizerische Bundesbahnen AG (SBB)\nSchweizerische Südostbahn AG (SOB)\nThurbo AG\nVerkehrsbetriebe Schaffhausen (vbsh)\nSchweizerische Bodensee-Schifffahrt AG (SBS)\nSchweizerische Schifffahrtsgesellschaft Untersee und Rhein AG (URh)"
+    },
+    {
+      "id": "about_007",
+      "label": "Der Strategische Ausschuss begleitet die Entscheidungen und die gemeinsame Ausri",
+      "text": "Der Strategische Ausschuss begleitet die Entscheidungen und die gemeinsame Ausrichtung der Gesellschaft."
+    },
+    {
+      "id": "about_009",
+      "label": "Stefan Thalmann (Präsident) Kanton Thurgau, Abteilungsleiter Öffentlicher Verkeh",
+      "text": "Stefan Thalmann (Präsident)\nKanton Thurgau, Abteilungsleiter Öffentlicher Verkehr / IBK-Kommission Verkehr"
+    },
+    {
+      "id": "about_010",
+      "label": "Christian Hillbrand (Vize-Präsident) Verkehrsverbund Vorarlberg (VVV), Geschäfts",
+      "text": "Christian Hillbrand (Vize-Präsident)\nVerkehrsverbund Vorarlberg (VVV),\nGeschäftsführer"
+    },
+    {
+      "id": "about_011",
+      "label": "Ralf Bendl VHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH, Geschäftsführer",
+      "text": "Ralf Bendl\nVHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH, Geschäftsführer"
+    },
+    {
+      "id": "about_012",
+      "label": "Claudia Bossert Thurbo AG, Unternehmensleiterin",
+      "text": "Claudia Bossert\nThurbo AG, Unternehmensleiterin"
+    },
+    {
+      "id": "about_013",
+      "label": "Peter Dittus Verkehrsministerium Baden-Württemberg, Referat 35 (Tarife, Verkehrs",
+      "text": "Peter Dittus\nVerkehrsministerium Baden-Württemberg, Referat 35 (Tarife, Verkehrsverbünde, Digitalisierung)"
+    },
+    {
+      "id": "about_014",
+      "label": "Bernd Hasenfratz Bodensee-Oberschwaben Verkehrsverbund GmbH (bodo), Geschäftsfüh",
+      "text": "Bernd Hasenfratz\nBodensee-Oberschwaben Verkehrsverbund GmbH (bodo), Geschäftsführer"
+    },
+    {
+      "id": "about_015",
+      "label": "Michel Pfirter Tarifverbund Ostwind (OTV), Geschäftsführer",
+      "text": "Michel Pfirter\nTarifverbund Ostwind (OTV), Geschäftsführer"
+    },
+    {
+      "id": "about_016",
+      "label": "Frank Weber Bodensee Schiffsbetriebe GmbH (BSB), Geschäftsführer / Stadtwerke Ko",
+      "text": "Frank Weber\nBodensee Schiffsbetriebe GmbH (BSB),\nGeschäftsführer / Stadtwerke Konstanz,\nBetriebsleiter Fährbetrieb"
+    },
+    {
+      "id": "about_018",
+      "label": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ih",
+      "text": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ihrer grenzüberschreitenden Angebote."
+    },
+    {
+      "id": "about_020",
+      "label": "Jean-Christophe Thieke Geschäftsleiter der 4 Länder Mobil GmbH",
+      "text": "Jean-Christophe Thieke\nGeschäftsleiter der 4 Länder Mobil GmbH"
+    },
+    {
+      "id": "about_021",
+      "label": "Sonja Stumme Marktmanagement und Marketing 4 Länder Mobil GmbH",
+      "text": "Sonja Stumme\nMarktmanagement und Marketing 4 Länder Mobil GmbH"
+    },
+    {
+      "id": "about_022",
+      "label": "Stefan Huwiler Buchhaltung/Finanzen/Personal (Thurbo AG, im Auftrag der 4 Länder",
+      "text": "Stefan Huwiler\nBuchhaltung/Finanzen/Personal (Thurbo AG, im Auftrag der 4 Länder Mobil GmbH)"
+    },
+    {
+      "id": "about_024",
+      "label": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ih",
+      "text": "Die Tarif- und Marketingkommission begleitet die Geschäftsstelle mit Fachwissen aus den beteiligten Organisationen und unterstützt gemeinsame Projekte."
+    }
+  ]
+}

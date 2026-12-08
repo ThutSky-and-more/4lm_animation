@@ -1,0 +1,419 @@
+{
+  "blocks": {
+    "home_000": {
+      "html": "4 Länder Mobil GmbH – für eine zukunftsgerichtete Mobilität ohne Grenzen",
+      "text": "4 Länder Mobil GmbH – für eine zukunftsgerichtete Mobilität ohne Grenzen",
+      "tag": "h1"
+    },
+    "home_001": {
+      "html": "Willkommen bei der 4 Länder Mobil GmbH. In der Vierländerregion arbeiten Verkehrsunternehmen, Verbünde und öffentliche Partner gemeinsam an einfacheren Reisen über Landesgrenzen hinweg. Hier finden Sie unsere Angebote, die Geschäftsstelle, Informationen zur Zusammenarbeit und aktuelle Einblicke in die Mobilität mit Bahn, Bus und Fähre rund um den Bodensee.",
+      "text": "Willkommen bei der 4 Länder Mobil GmbH. In der Vierländerregion arbeiten Verkehrsunternehmen, Verbünde und öffentliche Partner gemeinsam an einfacheren Reisen über Landesgrenzen hinweg. Hier finden Sie unsere Angebote, die Geschäftsstelle, Informationen zur Zusammenarbeit und aktuelle Einblicke in die Mobilität mit Bahn, Bus und Fähre rund um den Bodensee.",
+      "tag": "p"
+    },
+    "home_002": {
+      "html": "Neuigkeiten und Entwicklungen aus der Vierländerregion",
+      "text": "Neuigkeiten und Entwicklungen aus der Vierländerregion",
+      "tag": "h2"
+    },
+    "home_003": {
+      "html": "Entdecken Sie gemeinsame Angebote, aktuelle Projekte und Entwicklungen im öffentlichen Verkehr der Vierländerregion.",
+      "text": "Entdecken Sie gemeinsame Angebote, aktuelle Projekte und Entwicklungen im öffentlichen Verkehr der Vierländerregion.",
+      "tag": "p"
+    },
+    "home_004": {
+      "html": "<a href=\"https://www.bodensee-ticket.com\" rel=\"noreferrer noopener\" target=\"_blank\">Bodensee Ticket Bahn|Bus|Fähre</a>",
+      "text": "Bodensee Ticket Bahn|Bus|Fähre",
+      "tag": "h3"
+    },
+    "home_005": {
+      "html": "Ein gemeinsames Ticket der regionalen Verkehrsverbünde, Verkehrsunternehmen und Fähren für Ausflüge durch die gewählten Zonen der Vierländerregion.",
+      "text": "Ein gemeinsames Ticket der regionalen Verkehrsverbünde, Verkehrsunternehmen und Fähren für Ausflüge durch die gewählten Zonen der Vierländerregion.",
+      "tag": "p"
+    },
+    "home_006": {
+      "html": "<a data-id=\"https://www.bodensee-ticket.com\" data-type=\"link\" href=\"https://www.bodensee-ticket.com\" rel=\"noreferrer noopener\" target=\"_blank\">S-Bahn Bodensee</a>",
+      "text": "S-Bahn Bodensee",
+      "tag": "h3"
+    },
+    "home_007": {
+      "html": "Mit Bahn, Bus und Fähre über Landesgrenzen reisen.",
+      "text": "Mit Bahn, Bus und Fähre über Landesgrenzen reisen.",
+      "tag": "p"
+    },
+    "home_008": {
+      "html": "<a data-id=\"https://www.bodensee-ticket.com\" data-type=\"link\" href=\"https://www.bodensee-ticket.com\" rel=\"noreferrer noopener\" target=\"_blank\">Aktuelles / Presse</a>",
+      "text": "Aktuelles / Presse",
+      "tag": "h3"
+    },
+    "home_009": {
+      "html": "Neuigkeiten zur Gesellschaft, zum Bodensee Ticket und zu den Verbindungen der S-Bahn Bodensee.",
+      "text": "Neuigkeiten zur Gesellschaft, zum Bodensee Ticket und zu den Verbindungen der S-Bahn Bodensee.",
+      "tag": "p"
+    },
+    "home_010": {
+      "html": "<a data-id=\"14\" data-type=\"page\" href=\"ueber-uns.html\">Geschäftsstelle der <br/>4 Länder Mobil GmbH</a>",
+      "text": "Geschäftsstelle der\n4 Länder Mobil GmbH",
+      "tag": "h3"
+    },
+    "home_011": {
+      "html": "Die gemeinsame Geschäftsstelle in Kreuzlingen, ihre Aufgaben und die beteiligten Partner kennenlernen.",
+      "text": "Die gemeinsame Geschäftsstelle in Kreuzlingen, ihre Aufgaben und die beteiligten Partner kennenlernen.",
+      "tag": "p"
+    },
+    "home_012": {
+      "html": "Lernen Sie die Aufgaben, Ziele und Partner der 4 Länder Mobil GmbH kennen",
+      "text": "Lernen Sie die Aufgaben, Ziele und Partner der 4 Länder Mobil GmbH kennen",
+      "tag": "h2"
+    },
+    "home_013": {
+      "html": "Hier erfahren Sie mehr über die gemeinsamen Ziele, die Organisation und die Zusammenarbeit für einen vernetzten öffentlichen Verkehr.",
+      "text": "Hier erfahren Sie mehr über die gemeinsamen Ziele, die Organisation und die Zusammenarbeit für einen vernetzten öffentlichen Verkehr.",
+      "tag": "p"
+    },
+    "mission_001": {
+      "html": "Unsere Mission",
+      "text": "Unsere Mission",
+      "tag": "h2"
+    },
+    "mission_003": {
+      "html": "Gemeinsame Ziele und vernetzte Mobilität in der Vierländerregion",
+      "text": "Gemeinsame Ziele und vernetzte Mobilität in der Vierländerregion",
+      "tag": "h4"
+    },
+    "mission_004": {
+      "html": "Die Internationale Bodensee-Konferenz bildet den Rahmen für eine nachhaltige und grenzüberschreitende Verkehrsentwicklung. Dazu gehören gemeinsame Ziele, die Abstimmung der Partner und ein gut zugänglicher öffentlicher Verkehr.",
+      "text": "Die Internationale Bodensee-Konferenz bildet den Rahmen für eine nachhaltige und grenzüberschreitende Verkehrsentwicklung. Dazu gehören gemeinsame Ziele, die Abstimmung der Partner und ein gut zugänglicher öffentlicher Verkehr.",
+      "tag": "p"
+    },
+    "mission_005": {
+      "html": "Die beteiligten Regionen wollen ihre Verkehrsangebote gemeinsam weiterentwickeln und den Wechsel zwischen Ländern und Verkehrsmitteln erleichtern.",
+      "text": "Die beteiligten Regionen wollen ihre Verkehrsangebote gemeinsam weiterentwickeln und den Wechsel zwischen Ländern und Verkehrsmitteln erleichtern.",
+      "tag": "p"
+    },
+    "mission_006": {
+      "html": "Ein vernetztes Verkehrsangebot verbindet die Vierländerregion. Gemeinsame Planung, abgestimmte Informationen und zugängliche Tickets helfen dabei, Reisen über Landesgrenzen hinweg einfacher zu gestalten.",
+      "text": "Ein vernetztes Verkehrsangebot verbindet die Vierländerregion. Gemeinsame Planung, abgestimmte Informationen und zugängliche Tickets helfen dabei, Reisen über Landesgrenzen hinweg einfacher zu gestalten.",
+      "tag": "p"
+    },
+    "mission_007": {
+      "html": "Aus der seit 2023 bestehenden Zusammenarbeit im ÖV Bodenseeraum ging Anfang 2026 die 4 Länder Mobil GmbH hervor. Die Organisation führt die Kooperation langfristig weiter.",
+      "text": "Aus der seit 2023 bestehenden Zusammenarbeit im ÖV Bodenseeraum ging Anfang 2026 die 4 Länder Mobil GmbH hervor. Die Organisation führt die Kooperation langfristig weiter.",
+      "tag": "p"
+    },
+    "mission_008": {
+      "html": "Die gemeinsamen Arbeitsfelder umfassen:",
+      "text": "Die gemeinsamen Arbeitsfelder umfassen:",
+      "tag": "p"
+    },
+    "mission_009": {
+      "html": "die Akteure im öffentlichen Verkehr in der Vierländerregion Bodensee zu vernetzen;",
+      "text": "die Akteure im öffentlichen Verkehr in der Vierländerregion Bodensee zu vernetzen;",
+      "tag": "li"
+    },
+    "mission_010": {
+      "html": "Gemeinsame Information und Kooperation über Landesgrenzen hinweg.",
+      "text": "Gemeinsame Information und Kooperation über Landesgrenzen hinweg.",
+      "tag": "li"
+    },
+    "mission_011": {
+      "html": "Massnahmen für Angebotskommunikation, Tarif, Vertrieb und Vermarktung Maßnahmen anzustoßen und mit den Partnern umzusetzen.",
+      "text": "Massnahmen für Angebotskommunikation, Tarif, Vertrieb und Vermarktung Maßnahmen anzustoßen und mit den Partnern umzusetzen.",
+      "tag": "li"
+    },
+    "mission_012": {
+      "html": "In Kreuzlingen unterstützt die Geschäftsstelle die beteiligten Organisationen und begleitet gemeinsame Projekte für die gesamte Reisekette.",
+      "text": "In Kreuzlingen unterstützt die Geschäftsstelle die beteiligten Organisationen und begleitet gemeinsame Projekte für die gesamte Reisekette.",
+      "tag": "p"
+    },
+    "mission_014": {
+      "html": "Gemeinsame Ziele und vernetzte Mobilität in der Vierländerregion",
+      "text": "Gemeinsame Ziele und vernetzte Mobilität in der Vierländerregion",
+      "tag": "h4"
+    },
+    "mission_015": {
+      "html": "Abgestimmte Fahrpläne und Infrastruktur verbinden Städte und Gemeinden in der Vierländerregion. Die Zusammenarbeit berücksichtigt sowohl tägliche Wege als auch Reisen und Ausflüge.",
+      "text": "Abgestimmte Fahrpläne und Infrastruktur verbinden Städte und Gemeinden in der Vierländerregion. Die Zusammenarbeit berücksichtigt sowohl tägliche Wege als auch Reisen und Ausflüge.",
+      "tag": "p"
+    },
+    "mission_016": {
+      "html": "Neben der Bahn gehören Busse und Fähren zur Reisekette. Informationen, Anschlüsse und Fahrscheine sollen über die regionalen Zuständigkeiten hinweg zusammenpassen.",
+      "text": "Neben der Bahn gehören Busse und Fähren zur Reisekette. Informationen, Anschlüsse und Fahrscheine sollen über die regionalen Zuständigkeiten hinweg zusammenpassen.",
+      "tag": "p"
+    },
+    "mission_017": {
+      "html": "Die Zusammenarbeit berücksichtigt die Anbindung von Wohnorten, Arbeitsplätzen, Bildungsangeboten und Ausflugszielen in der Region.",
+      "text": "Die Zusammenarbeit berücksichtigt die Anbindung von Wohnorten, Arbeitsplätzen, Bildungsangeboten und Ausflugszielen in der Region.",
+      "tag": "p"
+    },
+    "mission_018": {
+      "html": "Neue Verbindungen erfordern gemeinsame Information und Vermarktung.",
+      "text": "Neue Verbindungen erfordern gemeinsame Information und Vermarktung.",
+      "tag": "p"
+    },
+    "mission_019": {
+      "html": "Bei grenzüberschreitenden Angeboten stimmen sich Verkehrsunternehmen und Verbünde über Planung und Kundeninformation ab.",
+      "text": "Bei grenzüberschreitenden Angeboten stimmen sich Verkehrsunternehmen und Verbünde über Planung und Kundeninformation ab.",
+      "tag": "p"
+    },
+    "mission_020": {
+      "html": "Verständliche Auskünfte und passende Fahrscheine unterstützen Fahrgäste von der ersten bis zur letzten Etappe.",
+      "text": "Verständliche Auskünfte und passende Fahrscheine unterstützen Fahrgäste von der ersten bis zur letzten Etappe.",
+      "tag": "p"
+    },
+    "mission_022": {
+      "html": "Studien",
+      "text": "Studien",
+      "tag": "h4"
+    },
+    "mission_023": {
+      "html": "Hochschule Kehl: Untersuchung zu rechtlichen und organisatorischen Möglichkeiten der grenzüberschreitenden ÖV-Zusammenarbeit, Mai 2025. Die Originalstudie steht als PDF bereit.",
+      "text": "Hochschule Kehl: Untersuchung zu rechtlichen und organisatorischen Möglichkeiten der grenzüberschreitenden ÖV-Zusammenarbeit, Mai 2025. Die Originalstudie steht als PDF bereit.",
+      "tag": "p"
+    },
+    "mission_024": {
+      "html": "Thurbo auf Rheinbrücke bei Schaffhausen © Foto: Christof Sonderegger",
+      "text": "Thurbo auf Rheinbrücke bei Schaffhausen © Foto: Christof Sonderegger",
+      "tag": "figcaption"
+    },
+    "about_000": {
+      "html": "Über uns.",
+      "text": "Über uns.",
+      "tag": "h2"
+    },
+    "about_001": {
+      "html": "Wer steckt hinter der 4 Länder Mobil GmbH?",
+      "text": "Wer steckt hinter der 4 Länder Mobil GmbH?",
+      "tag": "p"
+    },
+    "about_003": {
+      "html": "Bundesland Baden-Württemberg (25 %)<br/>Freistaat Bayern (15 %)<br/>Kanton Appenzell Ausserrhoden (5 %)<br/>Kanton Appenzell Innerrhoden (5 %)<br/>Kanton Schaffhausen (10 %)<br/>Kanton St.Gallen (10 %)<br/>Kanton Thurgau (10 %)<br/>Verkehrsverbund Vorarlberg GmbH – für das Land Vorarlberg (10 %)<br/>Fürstentum Liechtenstein (10 %)",
+      "text": "Bundesland Baden-Württemberg (25 %)\nFreistaat Bayern (15 %)\nKanton Appenzell Ausserrhoden (5 %)\nKanton Appenzell Innerrhoden (5 %)\nKanton Schaffhausen (10 %)\nKanton St.Gallen (10 %)\nKanton Thurgau (10 %)\nVerkehrsverbund Vorarlberg GmbH – für das Land Vorarlberg (10 %)\nFürstentum Liechtenstein (10 %)",
+      "tag": "p"
+    },
+    "about_005": {
+      "html": "<strong>Aus Deutschland:</strong><br/>Landkreis Konstanz<br/>Bodensee-Oberschwaben Verkehrsverbund GmbH (bodo),<br/>auch stellvertretend für die Landkreise Bodenseekreis, Lindau und Ravensburg<br/>VHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH<br/>DB Regio AG, Regio Baden-Württemberg<br/>SBB Deutschland GmbH<br/>Bodensee-Oberschwaben-Bahn GmbH &amp; Co. KG<br/>Arverio Bayern GmbH<br/>Bodensee Schiffsbetriebe GmbH (BSB)<br/>Stadtwerke Konstanz GmbH<br/><br/><strong>Aus Österreich:</strong><br/>VL Bodenseeschifffahrt GmbH &amp; Co. KG<br/><br/><strong>Aus der Schweiz:<br/></strong>Tarifverbund OSTWIND (OTV)<br/>Appenzeller Bahnen AG (AB)<br/>BUS Ostschweiz AG<br/>Postauto AG<br/>Schweizerische Bundesbahnen AG (SBB)<br/>Schweizerische Südostbahn AG (SOB)<br/>Thurbo AG<br/>Verkehrsbetriebe Schaffhausen (vbsh)<br/>Schweizerische Bodensee-Schifffahrt AG (SBS)<br/>Schweizerische Schifffahrtsgesellschaft Untersee und Rhein AG (URh)",
+      "text": "Aus Deutschland:\nLandkreis Konstanz\nBodensee-Oberschwaben Verkehrsverbund GmbH (bodo),\nauch stellvertretend für die Landkreise Bodenseekreis, Lindau und Ravensburg\nVHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH\nDB Regio AG, Regio Baden-Württemberg\nSBB Deutschland GmbH\nBodensee-Oberschwaben-Bahn GmbH & Co. KG\nArverio Bayern GmbH\nBodensee Schiffsbetriebe GmbH (BSB)\nStadtwerke Konstanz GmbH\nAus Österreich:\nVL Bodenseeschifffahrt GmbH & Co. KG\nAus der Schweiz:\nTarifverbund OSTWIND (OTV)\nAppenzeller Bahnen AG (AB)\nBUS Ostschweiz AG\nPostauto AG\nSchweizerische Bundesbahnen AG (SBB)\nSchweizerische Südostbahn AG (SOB)\nThurbo AG\nVerkehrsbetriebe Schaffhausen (vbsh)\nSchweizerische Bodensee-Schifffahrt AG (SBS)\nSchweizerische Schifffahrtsgesellschaft Untersee und Rhein AG (URh)",
+      "tag": "p"
+    },
+    "about_007": {
+      "html": "Der Strategische Ausschuss begleitet die Entscheidungen und die gemeinsame Ausrichtung der Gesellschaft.",
+      "text": "Der Strategische Ausschuss begleitet die Entscheidungen und die gemeinsame Ausrichtung der Gesellschaft.",
+      "tag": "summary"
+    },
+    "about_009": {
+      "html": "Stefan Thalmann (Präsident)<br/>Kanton Thurgau, Abteilungsleiter Öffentlicher Verkehr / IBK-Kommission Verkehr",
+      "text": "Stefan Thalmann (Präsident)\nKanton Thurgau, Abteilungsleiter Öffentlicher Verkehr / IBK-Kommission Verkehr",
+      "tag": "figcaption"
+    },
+    "about_010": {
+      "html": "Christian Hillbrand (Vize-Präsident)<br/>Verkehrsverbund Vorarlberg (VVV), <br/>Geschäftsführer",
+      "text": "Christian Hillbrand (Vize-Präsident)\nVerkehrsverbund Vorarlberg (VVV),\nGeschäftsführer",
+      "tag": "figcaption"
+    },
+    "about_011": {
+      "html": "Ralf Bendl <br/>VHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH, Geschäftsführer",
+      "text": "Ralf Bendl\nVHB Verkehrsunternehmen Hegau-Bodensee Verbund GmbH, Geschäftsführer",
+      "tag": "figcaption"
+    },
+    "about_012": {
+      "html": "Claudia Bossert<br/>Thurbo AG, Unternehmensleiterin",
+      "text": "Claudia Bossert\nThurbo AG, Unternehmensleiterin",
+      "tag": "figcaption"
+    },
+    "about_013": {
+      "html": "Peter Dittus<br/>Verkehrsministerium Baden-Württemberg, Referat 35 (Tarife, Verkehrsverbünde, Digitalisierung)",
+      "text": "Peter Dittus\nVerkehrsministerium Baden-Württemberg, Referat 35 (Tarife, Verkehrsverbünde, Digitalisierung)",
+      "tag": "figcaption"
+    },
+    "about_014": {
+      "html": "Bernd Hasenfratz<br/>Bodensee-Oberschwaben Verkehrsverbund GmbH (bodo), Geschäftsführer",
+      "text": "Bernd Hasenfratz\nBodensee-Oberschwaben Verkehrsverbund GmbH (bodo), Geschäftsführer",
+      "tag": "figcaption"
+    },
+    "about_015": {
+      "html": "Michel Pfirter<br/>Tarifverbund Ostwind (OTV), Geschäftsführer",
+      "text": "Michel Pfirter\nTarifverbund Ostwind (OTV), Geschäftsführer",
+      "tag": "figcaption"
+    },
+    "about_016": {
+      "html": "Frank Weber<br/>Bodensee Schiffsbetriebe GmbH (BSB), <br/>Geschäftsführer / Stadtwerke Konstanz, <br/>Betriebsleiter Fährbetrieb",
+      "text": "Frank Weber\nBodensee Schiffsbetriebe GmbH (BSB),\nGeschäftsführer / Stadtwerke Konstanz,\nBetriebsleiter Fährbetrieb",
+      "tag": "figcaption"
+    },
+    "about_018": {
+      "html": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ihrer grenzüberschreitenden Angebote.",
+      "text": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ihrer grenzüberschreitenden Angebote.",
+      "tag": "summary"
+    },
+    "about_020": {
+      "html": "Jean-Christophe Thieke<br/>Geschäftsleiter der 4 Länder Mobil GmbH",
+      "text": "Jean-Christophe Thieke\nGeschäftsleiter der 4 Länder Mobil GmbH",
+      "tag": "figcaption"
+    },
+    "about_021": {
+      "html": "Sonja Stumme<br/>Marktmanagement und Marketing 4 Länder Mobil GmbH",
+      "text": "Sonja Stumme\nMarktmanagement und Marketing 4 Länder Mobil GmbH",
+      "tag": "figcaption"
+    },
+    "about_022": {
+      "html": "Stefan Huwiler<br/>Buchhaltung/Finanzen/Personal (Thurbo AG, im Auftrag der 4 Länder Mobil GmbH)",
+      "text": "Stefan Huwiler\nBuchhaltung/Finanzen/Personal (Thurbo AG, im Auftrag der 4 Länder Mobil GmbH)",
+      "tag": "figcaption"
+    },
+    "about_024": {
+      "html": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ihrer grenzüberschreitenden Angebote.",
+      "text": "Die Geschäftsstelle in Kreuzlingen unterstützt die Partner bei der Abstimmung ihrer grenzüberschreitenden Angebote.",
+      "tag": "summary"
+    },
+    "jobs_000": {
+      "html": "<strong>Unsere aktuellen Stellenangebote</strong>",
+      "text": "Unsere aktuellen Stellenangebote",
+      "tag": "p"
+    },
+    "jobs_001": {
+      "html": "Die 4 Länder Mobil GmbH arbeitet gemeinsam mit Verkehrsunternehmen, Verbünden und öffentlichen Partnern an einer besseren grenzüberschreitenden Mobilität. Die Geschäftsstelle in Kreuzlingen begleitet gemeinsame Projekte in den Bereichen Fahrgastinformation, Marketing, Tarife und Vertrieb. Mitarbeitende unterstützen dabei den Austausch zwischen den Organisationen und die Weiterentwicklung gemeinsamer Angebote. Aktuelle offene Stellen und die jeweiligen Bewerbungsinformationen werden von der Organisation veröffentlicht.",
+      "text": "Die 4 Länder Mobil GmbH arbeitet gemeinsam mit Verkehrsunternehmen, Verbünden und öffentlichen Partnern an einer besseren grenzüberschreitenden Mobilität. Die Geschäftsstelle in Kreuzlingen begleitet gemeinsame Projekte in den Bereichen Fahrgastinformation, Marketing, Tarife und Vertrieb. Mitarbeitende unterstützen dabei den Austausch zwischen den Organisationen und die Weiterentwicklung gemeinsamer Angebote. Aktuelle offene Stellen und die jeweiligen Bewerbungsinformationen werden von der Organisation veröffentlicht.",
+      "tag": "p"
+    },
+    "contact_000": {
+      "html": "Kontakt",
+      "text": "Kontakt",
+      "tag": "h2"
+    },
+    "contact_001": {
+      "html": "Foto: Jean-Christophe Thieke (2023)",
+      "text": "Foto: Jean-Christophe Thieke (2023)",
+      "tag": "figcaption"
+    },
+    "contact_002": {
+      "html": "Fragen zu einer konkreten Reise, zu Fahrkarten oder zu einer Fahrt richten Sie bitte an das zuständige Verkehrsunternehmen oder den jeweiligen Tarifverbund. Dort erhalten Sie die passenden Auskünfte für Ihr Anliegen.",
+      "text": "Fragen zu einer konkreten Reise, zu Fahrkarten oder zu einer Fahrt richten Sie bitte an das zuständige Verkehrsunternehmen oder den jeweiligen Tarifverbund. Dort erhalten Sie die passenden Auskünfte für Ihr Anliegen.",
+      "tag": "p"
+    },
+    "contact_003": {
+      "html": "Die Geschäftsstelle der 4 Länder Mobil GmbH erreichen Sie über die folgenden Kontaktangaben in Kreuzlingen.",
+      "text": "Die Geschäftsstelle der 4 Länder Mobil GmbH erreichen Sie über die folgenden Kontaktangaben in Kreuzlingen.",
+      "tag": "p"
+    },
+    "contact_004": {
+      "html": "Bahnhofstrasse 31, Postfach",
+      "text": "Bahnhofstrasse 31, Postfach",
+      "tag": "p"
+    },
+    "contact_005": {
+      "html": "8280 Kreuzlingen (Schweiz)",
+      "text": "8280 Kreuzlingen (Schweiz)",
+      "tag": "p"
+    },
+    "contact_006": {
+      "html": "+41 71 554 00 35",
+      "text": "+41 71 554 00 35",
+      "tag": "p"
+    },
+    "contact_007": {
+      "html": "<a href=\"mailto:info@4laendermobil.com\" rel=\"nofollow\">info @ 4laendermobil.com</a>",
+      "text": "info @ 4laendermobil.com",
+      "tag": "p"
+    },
+    "contact_008": {
+      "html": "Informationen zum Bodensee Ticket erhalten Sie auf der zugehörigen Website. Für Fragen zum Angebot steht Ihnen die folgende Kontaktadresse zur Verfügung:",
+      "text": "Informationen zum Bodensee Ticket erhalten Sie auf der zugehörigen Website. Für Fragen zum Angebot steht Ihnen die folgende Kontaktadresse zur Verfügung:",
+      "tag": "p"
+    },
+    "contact_009": {
+      "html": "<a href=\"mailto:info@bodensee-ticket.com\" rel=\"nofollow\">info @ bodensee-ticket.com</a>",
+      "text": "info @ bodensee-ticket.com",
+      "tag": "p"
+    }
+  },
+  "images": {
+    "1663a4681307": {
+      "source": "assets/original/fba569211e-20251129_4LM_Logo_final_CMYK_345mm_Frutiger_V3a.png",
+      "alt": "4 Länder Mobil GmbH"
+    },
+    "20c3c6548e38": {
+      "source": "assets/original/b236d09e7c-4-Laender-Mobil-GmbH-Fotomontage-Zuege-in-Lindau-Bild-Achim-Mende-scaled.jpg",
+      "alt": "Copyright 4 Länder Mobil Gmbh / A. Mende"
+    },
+    "7ea159afb16e": {
+      "source": "assets/original/ea906c88b1-20260810_Rekordzahlen_BoTic.png",
+      "alt": ""
+    },
+    "872c82fbde69": {
+      "source": "assets/original/e42a9235f0-1032x774_BoTic_Pavillon_2026_Web-1024x768.png",
+      "alt": ""
+    },
+    "de23da6d0e88": {
+      "source": "assets/original/b917267f19-20260614_Screenshot_S-BahnBodensee_1384x1002-1024x741.png",
+      "alt": ""
+    },
+    "6d2e4696320b": {
+      "source": "assets/original/f2fbbdf8fd-PR2_Screenshot-2026-06-16-173540-edited.png",
+      "alt": ""
+    },
+    "ec0a2a7d1572": {
+      "source": "assets/original/47769be877-IMG_E6451-edited-scaled.jpg",
+      "alt": ""
+    },
+    "fa237e73ecf0": {
+      "source": "assets/original/a60f8e7709-20211214_Zielbild_Bodensee_gross-1024x724.jpg",
+      "alt": "Die IBK-Regierungschefkonferenz hat am 10. Dezember 2021 das «Zielbild Raum und Verkehr für die internationale Bodenseeregion» beschlossen. Mit diesem Zielbild verfügen die Regionen rund um den Bodensee über einen Orientierungsrahmen für ein grenzüberschreitend abgestimmtes Raumverständnis."
+    },
+    "464f8decf7a9": {
+      "source": "assets/original/c603a77cc5-20240924_LS_Verbunds-Zonen-Uebersicht_24_V2_2-1024x685.png",
+      "alt": ""
+    },
+    "ede5b5cbb9dd": {
+      "source": "assets/original/11ec25de3c-CD428-450751-683x1024.jpg",
+      "alt": ""
+    },
+    "c500bb5404dc": {
+      "source": "assets/original/03a5de3851-20260617_rsf_kttg_dep-div_stefan-thalmann-edited-1.jpg",
+      "alt": ""
+    },
+    "7bc93f729753": {
+      "source": "assets/original/89aa584e98-CH_small-edited.jpg",
+      "alt": ""
+    },
+    "ef2142830bab": {
+      "source": "assets/original/202e3462f9-Pressebild-Ralf-Bendl-2013_828x926-edited-1.jpg",
+      "alt": ""
+    },
+    "f9fdbf8fa482": {
+      "source": "assets/original/537e26c1e0-20240916-Shooting-GL-und-Verwaltung-edited-1.jpg",
+      "alt": ""
+    },
+    "3f14e6d34038": {
+      "source": "assets/original/d10d90f523-Dittus1.jpg",
+      "alt": ""
+    },
+    "9908635d2534": {
+      "source": "assets/original/5f22e0318a-lenakessler_pressbebilder_bernd_BHFRV-5345-edited-1.jpg",
+      "alt": ""
+    },
+    "cc227d43f723": {
+      "source": "assets/original/3e95dec39c-113-ostwind-businessportraits-michel-edited.jpg",
+      "alt": ""
+    },
+    "587dad5c54d1": {
+      "source": "assets/original/29d9d79cd0-FrankWeber_E8A8148-edited.jpg",
+      "alt": ""
+    },
+    "dddfaabfef52": {
+      "source": "assets/original/d98ac2c7db-20220906_JCT_CHM4021-edited-scaled.jpg",
+      "alt": ""
+    },
+    "16c56b0dd0aa": {
+      "source": "assets/original/4ebde7df18-20240705_SonjaStumme_Welcome_1200x627-edited-1.jpg",
+      "alt": ""
+    },
+    "db22b5e7dd5c": {
+      "source": "assets/original/a21c117fe2-CD556-02341-edited.jpg",
+      "alt": ""
+    },
+    "6dda25afbfdb": {
+      "source": "assets/original/5586494f68-20230921_Sonnenaufgaben_FaehreKN-Mbg_JCThieke_1-1024x768.jpg",
+      "alt": "Foto: Jean-Christophe Thieke (2023)"
+    }
+  }
+}

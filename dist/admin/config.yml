@@ -1,0 +1,401 @@
+{
+  "backend": {
+    "name": "git-gateway",
+    "branch": "main",
+    "identity_url": "https://vierlaendermobiel.netlify.app/.netlify/identity",
+    "gateway_url": "https://vierlaendermobiel.netlify.app/.netlify/git",
+    "commit_messages": {
+      "create": "Inhalt erstellt: {{collection}} / {{slug}}",
+      "update": "Inhalt aktualisiert: {{collection}} / {{slug}}",
+      "delete": "Inhalt entfernt: {{collection}} / {{slug}}",
+      "uploadMedia": "Bild hochgeladen: {{path}}",
+      "deleteMedia": "Bild entfernt: {{path}}"
+    }
+  },
+  "media_folder": "dist/assets/uploads",
+  "public_folder": "/assets/uploads",
+  "site_url": "https://vierlaendermobiel.netlify.app",
+  "display_url": "https://vierlaendermobiel.netlify.app",
+  "logo_url": "https://vierlaendermobiel.netlify.app/assets/logo.webp",
+  "locale": "de",
+  "editor": {
+    "preview": true
+  },
+  "collections": [
+    {
+      "name": "news",
+      "label": "News",
+      "label_singular": "News",
+      "folder": "content/news",
+      "create": true,
+      "format": "json",
+      "extension": "json",
+      "slug": "{{year}}-{{month}}-{{day}}-{{slug}}",
+      "summary": "{{title}} · {{date}}",
+      "preview_path": "news/{{slug}}/",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Titel",
+          "widget": "string"
+        },
+        {
+          "name": "date",
+          "label": "Datum",
+          "widget": "datetime",
+          "format": "YYYY-MM-DD",
+          "date_format": "DD.MM.YYYY",
+          "time_format": false
+        },
+        {
+          "name": "published",
+          "label": "Veröffentlicht",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "featured",
+          "label": "Auf der Startseite zeigen",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "image",
+          "label": "Titelbild",
+          "widget": "image"
+        },
+        {
+          "name": "excerpt",
+          "label": "Kurzbeschreibung",
+          "widget": "text"
+        },
+        {
+          "name": "body",
+          "label": "Inhalt",
+          "widget": "markdown"
+        },
+        {
+          "name": "external_url",
+          "label": "Externer Link (optional)",
+          "widget": "string",
+          "required": false,
+          "hint": "Leer lassen, um die News auf dieser Website zu öffnen."
+        }
+      ]
+    },
+    {
+      "name": "jobs",
+      "label": "Jobs",
+      "label_singular": "Stelle",
+      "folder": "content/jobs",
+      "create": true,
+      "format": "json",
+      "extension": "json",
+      "slug": "{{slug}}",
+      "summary": "{{title}} · {{location}}",
+      "preview_path": "jobs/{{slug}}/",
+      "fields": [
+        {
+          "name": "title",
+          "label": "Stellenbezeichnung",
+          "widget": "string"
+        },
+        {
+          "name": "published",
+          "label": "Stelle ist offen",
+          "widget": "boolean",
+          "default": true
+        },
+        {
+          "name": "date",
+          "label": "Veröffentlicht am",
+          "widget": "datetime",
+          "format": "YYYY-MM-DD",
+          "date_format": "DD.MM.YYYY",
+          "time_format": false
+        },
+        {
+          "name": "pensum",
+          "label": "Pensum",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "location",
+          "label": "Arbeitsort",
+          "widget": "string",
+          "default": "Kreuzlingen"
+        },
+        {
+          "name": "start",
+          "label": "Stellenantritt",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "description",
+          "label": "Stellenbeschreibung",
+          "widget": "markdown"
+        },
+        {
+          "name": "email",
+          "label": "Bewerbungsadresse",
+          "widget": "string",
+          "default": "info@4laendermobil.com"
+        },
+        {
+          "name": "application_url",
+          "label": "Bewerbungslink (optional)",
+          "widget": "string",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "Seiten bearbeiten",
+      "files": [
+        {
+          "name": "home",
+          "label": "Startseite",
+          "file": "content/pages/home.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Seite",
+              "widget": "hidden"
+            },
+            {
+              "name": "blocks",
+              "label": "Texte",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bereich",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 14,
+              "max": 14
+            }
+          ]
+        },
+        {
+          "name": "mission",
+          "label": "Unsere Mission",
+          "file": "content/pages/mission.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Seite",
+              "widget": "hidden"
+            },
+            {
+              "name": "blocks",
+              "label": "Texte",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bereich",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 21,
+              "max": 21
+            }
+          ]
+        },
+        {
+          "name": "about",
+          "label": "Über uns",
+          "file": "content/pages/about.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Seite",
+              "widget": "hidden"
+            },
+            {
+              "name": "blocks",
+              "label": "Texte",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bereich",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 18,
+              "max": 18
+            }
+          ]
+        },
+        {
+          "name": "jobs",
+          "label": "Jobs – Einleitung",
+          "file": "content/pages/jobs.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Seite",
+              "widget": "hidden"
+            },
+            {
+              "name": "blocks",
+              "label": "Texte",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bereich",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 2,
+              "max": 2
+            }
+          ]
+        },
+        {
+          "name": "contact",
+          "label": "Kontakt",
+          "file": "content/pages/contact.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Seite",
+              "widget": "hidden"
+            },
+            {
+              "name": "blocks",
+              "label": "Texte",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bereich",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 10,
+              "max": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "images",
+      "label": "Bilder und Logo",
+      "files": [
+        {
+          "name": "images",
+          "label": "Website-Bilder",
+          "file": "content/images.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Bereich",
+              "widget": "hidden"
+            },
+            {
+              "name": "images",
+              "label": "Bilder",
+              "widget": "list",
+              "allow_add": false,
+              "summary": "{{fields.label}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "ID",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "label",
+                  "label": "Bildbezeichnung",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "image",
+                  "label": "Bild",
+                  "widget": "image"
+                },
+                {
+                  "name": "alt",
+                  "label": "Bildbeschreibung",
+                  "widget": "string",
+                  "required": false
+                }
+              ],
+              "min": 22,
+              "max": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

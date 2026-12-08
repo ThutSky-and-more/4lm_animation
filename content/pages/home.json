@@ -1,0 +1,75 @@
+{
+  "title": "Startseite",
+  "blocks": [
+    {
+      "id": "home_000",
+      "label": "Überschrift: 4 Länder Mobil GmbH – für eine zukunftsgerichtete Mobilität ohne Grenzen",
+      "text": "4 Länder Mobil GmbH – für eine zukunftsgerichtete Mobilität ohne Grenzen"
+    },
+    {
+      "id": "home_001",
+      "label": "Willkommen bei der 4 Länder Mobil GmbH. In der Vierländerregion arbeiten Verkehr",
+      "text": "Willkommen bei der 4 Länder Mobil GmbH. In der Vierländerregion arbeiten Verkehrsunternehmen, Verbünde und öffentliche Partner gemeinsam an einfacheren Reisen über Landesgrenzen hinweg. Hier finden Sie unsere Angebote, die Geschäftsstelle, Informationen zur Zusammenarbeit und aktuelle Einblicke in die Mobilität mit Bahn, Bus und Fähre rund um den Bodensee."
+    },
+    {
+      "id": "home_002",
+      "label": "Überschrift: Neuigkeiten und Entwicklungen aus der Vierländerregion",
+      "text": "Neuigkeiten und Entwicklungen aus der Vierländerregion"
+    },
+    {
+      "id": "home_003",
+      "label": "Entdecken Sie gemeinsame Angebote, aktuelle Projekte und Entwicklungen im öffent",
+      "text": "Entdecken Sie gemeinsame Angebote, aktuelle Projekte und Entwicklungen im öffentlichen Verkehr der Vierländerregion."
+    },
+    {
+      "id": "home_004",
+      "label": "Überschrift: Bodensee Ticket Bahn|Bus|Fähre",
+      "text": "Bodensee Ticket Bahn|Bus|Fähre"
+    },
+    {
+      "id": "home_005",
+      "label": "Ein gemeinsames Ticket der regionalen Verkehrsverbünde, Verkehrsunternehmen und ",
+      "text": "Ein gemeinsames Ticket der regionalen Verkehrsverbünde, Verkehrsunternehmen und Fähren für Ausflüge durch die gewählten Zonen der Vierländerregion."
+    },
+    {
+      "id": "home_006",
+      "label": "Überschrift: S-Bahn Bodensee",
+      "text": "S-Bahn Bodensee"
+    },
+    {
+      "id": "home_007",
+      "label": "Mit Bahn, Bus und Fähre über Landesgrenzen reisen.",
+      "text": "Mit Bahn, Bus und Fähre über Landesgrenzen reisen."
+    },
+    {
+      "id": "home_008",
+      "label": "Überschrift: Aktuelles / Presse",
+      "text": "Aktuelles / Presse"
+    },
+    {
+      "id": "home_009",
+      "label": "Neuigkeiten zur Gesellschaft, zum Bodensee Ticket und zu den Verbindungen der S-",
+      "text": "Neuigkeiten zur Gesellschaft, zum Bodensee Ticket und zu den Verbindungen der S-Bahn Bodensee."
+    },
+    {
+      "id": "home_010",
+      "label": "Überschrift: Geschäftsstelle der 4 Länder Mobil GmbH",
+      "text": "Geschäftsstelle der\n4 Länder Mobil GmbH"
+    },
+    {
+      "id": "home_011",
+      "label": "Die gemeinsame Geschäftsstelle in Kreuzlingen, ihre Aufgaben und die beteiligten",
+      "text": "Die gemeinsame Geschäftsstelle in Kreuzlingen, ihre Aufgaben und die beteiligten Partner kennenlernen."
+    },
+    {
+      "id": "home_012",
+      "label": "Überschrift: Lernen Sie die Aufgaben, Ziele und Partner der 4 Länder Mobil GmbH kennen",
+      "text": "Lernen Sie die Aufgaben, Ziele und Partner der 4 Länder Mobil GmbH kennen"
+    },
+    {
+      "id": "home_013",
+      "label": "Hier erfahren Sie mehr über die gemeinsamen Ziele, die Organisation und die Zusa",
+      "text": "Hier erfahren Sie mehr über die gemeinsamen Ziele, die Organisation und die Zusammenarbeit für einen vernetzten öffentlichen Verkehr."
+    }
+  ]
+}

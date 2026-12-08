@@ -1,10 +1,13 @@
 # 4 Länder Mobil · Region in Bewegung
 
-Eigenständiger Website-Entwurf nach der Gestaltung von [4laendermobil.com](https://4laendermobil.com/), ergänzt um eine scrollgesteuerte Verkehrsanimation nach dem Prinzip des Watson-Artikels. Keine offizielle Website der Organisation.
+Website mit dem übernommenen visuellen Aufbau von [4laendermobil.com](https://4laendermobil.com/), ergänzt um eine scrollgesteuerte Verkehrsanimation nach dem Prinzip des Watson-Artikels und einen Editor unter `/admin/`. Die ursprüngliche Typografie, Fotos und Seitengestaltung sind lokal enthalten. Keine offizielle Website der Organisation.
+
+Live: https://vierlaendermobiel.netlify.app/ · [Admin einrichten und verwenden](ADMIN_SETUP.md).
 
 ## Enthalten
 
 - Startseite, Mission, Über uns, Jobs und Kontakt.
+- News, Stellenangebote, bestehende Seitentexte und Bilder über Decap CMS mit Netlify Identity bearbeiten. Der Editor benötigt die einmalige Einrichtung von Identity und Git Gateway im bestehenden Netlify-Projekt und die serverseitig erlaubte Rolle `admin`.
 - **Region in Bewegung**: acht Scroll-Kapitel mit feststehender Karte, gleitender Uhrzeit, wechselnden Kartenausschnitten und Fahrzeugbewegungen.
 - Freie Karte mit Tageszeit, Wiedergabe/Pause, Tempo, fünf Regionsausschnitten, Zoom, Ziehen, Verkehrsmittel-Filtern und antippbaren Fahrzeugen.
 - Übersicht über das **gesamte regionale Netzgebiet**, einschliesslich Hegau, Schaffhausen, Thurgau, St.Gallen, Appenzellerland, Oberschwaben, Allgäu, Vorarlberg und Liechtenstein. Kein reiner Seeufer-Ausschnitt; die rechteckige Kartenauswahl ist keine offizielle Tarifzonengrenze.
@@ -26,7 +29,7 @@ Wiederkehrende Halte- und Zeitmuster werden verlustfrei geteilt. Die JSON-Datei 
 
 ## Ansehen und bearbeiten
 
-Alles läuft statisch ohne Node-Pakete, API-Key oder Backend:
+Die Website wird mit der Python-Standardbibliothek statisch gebaut, ohne Node-Pakete oder API-Key. Der Editor verwendet Netlify Identity und Git Gateway:
 
 ```sh
 python3 scripts/build.py
@@ -35,8 +38,9 @@ python3 -m http.server 8080 --directory dist
 
 Danach `http://localhost:8080` öffnen. Nicht direkt als `file://` öffnen, weil die Karte Daten per `fetch` lädt.
 
-- Texte und Seiten: `scripts/build.py`.
-- Gestaltung: `dist/assets/style.css`.
+- Redaktionsinhalte: `content/`.
+- Seitenstruktur: `templates/`, Erzeugung: `scripts/build.py`.
+- Gestaltung: lokale Original-Styles in den Templates und `dist/assets/original-layout.css`; Karte: `dist/assets/animation.css`.
 - Scrollsteuerung und Kartendarstellung: `dist/assets/map.js`.
 - Gemeinsame Navigation: `dist/assets/ui.js`.
 - Region und Datenauswahl: `scripts/import_gtfs.py`.
@@ -50,7 +54,7 @@ Das Repository in Netlify importieren. Die Datei `netlify.toml` setzt automatisc
 - Build: `python3 scripts/build.py`
 - Publish-Verzeichnis: `dist`
 
-Es sind keine Umgebungsvariablen notwendig.
+Es sind keine Umgebungsvariablen notwendig. Für `/admin/` zusätzlich [die Identity-Einrichtung](ADMIN_SETUP.md) abschliessen.
 
 ## GitHub Pages
 
@@ -82,6 +86,6 @@ Nur Verkehrstage wählen, für die **alle** Feeds gültige Daten besitzen. Ein I
 
 ## Quellen und Rechte
 
-Logo und Bildmaterial: Originalwebsite der 4 Länder Mobil GmbH; Rechte verbleiben bei den jeweiligen Rechteinhabern. Lindau: © 4 Länder Mobil GmbH / Achim Mende. Fährmotiv: Jean-Christophe Thieke (2023). Die Original-URLs sind in `dist/assets/sources.json` dokumentiert. Markennamen und Bildmaterial sind nicht als frei lizenziert gekennzeichnet.
+Logo, Bildmaterial und ursprüngliche Seitengestaltung: Originalwebsite der 4 Länder Mobil GmbH; Rechte verbleiben bei den jeweiligen Rechteinhabern. Lindau: © 4 Länder Mobil GmbH / Achim Mende. Fährmotiv: Jean-Christophe Thieke (2023). Die Original-URLs sind in `dist/assets/original-sources.json` und `dist/assets/sources.json` dokumentiert. Markennamen und Bildmaterial sind nicht als frei lizenziert gekennzeichnet. Lizenztexte für den selbst gehosteten Editor, das Identity-Widget und Inter liegen unter `dist/assets/vendor/`.
 
 Ländergrenzen und Seen: [Natural Earth](https://www.naturalearthdata.com/), Public Domain; Geometrien vereinfacht. Originalquellen und Grenzen der Darstellung sind auch auf `quellen.html` erklärt. Der Entwurf ist mit `noindex` versehen.
